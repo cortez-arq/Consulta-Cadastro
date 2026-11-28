@@ -1,3 +1,6 @@
+Integrantes:
+Pedro Cortez Rodrigues Alves e Vinícius de Oliveira Cardoso
+
 # SaaS App
 
 Aplicação web desenvolvida em Java para consulta e cadastro de clientes, com persistência em MySQL e execução no Apache Tomcat.
